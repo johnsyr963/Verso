@@ -16,6 +16,8 @@ runs inside your own browser.
 <img src="https://img.shields.io/badge/TypeScript-5-C9A227?style=for-the-badge&logo=typescript&logoColor=C9A227&labelColor=0B0F0C" alt="TypeScript 5"><img src="https://img.shields.io/badge/Preact-10-C9A227?style=for-the-badge&logo=preact&logoColor=C9A227&labelColor=0B0F0C" alt="Preact 10"><img src="https://img.shields.io/badge/Sass-C9A227?style=for-the-badge&logo=sass&logoColor=C9A227&labelColor=0B0F0C" alt="Sass"><img src="https://img.shields.io/badge/Webpack-5-C9A227?style=for-the-badge&logo=webpack&logoColor=C9A227&labelColor=0B0F0C" alt="Webpack 5">
 </p>
 
+**[Live →](https://trippixn.com/verso)**
+
 </div>
 
 <img src="assets/divider.png" width="100%" alt="">
