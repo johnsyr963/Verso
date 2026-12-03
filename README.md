@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Verso — see who's on the other side">
+<img src="assets/logo.png" width="112" alt="Verso">
+
+# Verso
 
 **See who's on the other side.**
 
@@ -18,8 +20,6 @@ runs inside your own browser.
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
 <div align="center">
 
 Verso is a private project. This is a preview of what it does and how it's
@@ -28,8 +28,6 @@ put together — the source stays private.
 **One pasted script** · zero installs · nothing leaves the browser
 
 </div>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -45,9 +43,7 @@ put together — the source stays private.
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-zap.png" width="22" align="top"> &nbsp;How it works
+## How it works
 
 ```
   instagram.com ─────────────────────────────────────────────────┐
@@ -84,9 +80,7 @@ merge or replace, so a list built on one machine survives to the next.
 fixture accounts, which is how every screenshot above was rendered and how the
 interface is worked on without touching a real account.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-layers.png" width="22" align="top"> &nbsp;What it's made of
+## What it's made of
 
 | | |
 |:--|:--|
@@ -107,8 +101,6 @@ interface is worked on without touching a real account.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.png"><img alt="Trippixn" src="assets/mark-light.png" width="30"></picture>
 
 Built by **[Trippixn](https://trippixn.com)** &nbsp;·&nbsp; [discord.gg/syria](https://discord.gg/syria)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <sub>Verso is a private project. This repository is a preview — the source is not published.</sub>
 
