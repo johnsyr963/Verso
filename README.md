@@ -4,7 +4,7 @@
 
 # Verso
 
-**See who doesn't follow you back on Instagram, and unfollow only the ones you pick.**
+**A Tampermonkey userscript that shows who doesn't follow you back on Instagram, and unfollows only the ones you pick.**
 
 <img src="assets/scan.gif" width="100%" alt="Verso opening on Instagram, scanning 412 following and 372 followers, and landing on the 47 accounts that don't follow back">
 
@@ -18,7 +18,10 @@ just the list, sorted, with the people who left you since last time.
 <img src="https://img.shields.io/badge/TypeScript-5-201F1D?style=for-the-badge&logo=typescript&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript 5"><img src="https://img.shields.io/badge/Preact-10-201F1D?style=for-the-badge&logo=preact&logoColor=EDE9E2&labelColor=201F1D" alt="Preact 10"><img src="https://img.shields.io/badge/Sass-201F1D?style=for-the-badge&logo=sass&logoColor=EDE9E2&labelColor=201F1D" alt="Sass"><img src="https://img.shields.io/badge/Webpack-5-201F1D?style=for-the-badge&logo=webpack&logoColor=EDE9E2&labelColor=201F1D" alt="Webpack 5"><img src="https://img.shields.io/badge/Tampermonkey-userscript-201F1D?style=for-the-badge&logo=tampermonkey&logoColor=EDE9E2&labelColor=201F1D" alt="Tampermonkey userscript"><img src="https://img.shields.io/badge/FastAPI-201F1D?style=for-the-badge&logo=fastapi&logoColor=EDE9E2&labelColor=201F1D" alt="FastAPI">
 </p>
 
-**[Live →](https://trippixn.com/verso)**
+**[Live →](https://trippixn.com/verso)** &nbsp;·&nbsp; **[Install →](https://trippixn.com/verso/verso.user.js)**
+
+<sub>Verso is a <b>Tampermonkey userscript</b>: a small script your browser runs on instagram.com, not an app or an extension of its own.<br>
+Get <a href="https://www.tampermonkey.net">Tampermonkey</a> (Chrome, Firefox, Edge, Safari), click Install, then open Instagram and tap the gold V. It updates itself.</sub>
 
 </div>
 
