@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" width="112" alt="Verso">
-
-# Verso
+<img src="assets/banner.png" width="100%" alt="Verso — see who's on the other side">
 
 **See who's on the other side.**
 
@@ -10,17 +8,17 @@ Scan the accounts you follow on Instagram, find the ones that do not follow
 you back, and unfollow only the ones you pick — from a single script that
 runs inside your own browser.
 
-<img src="assets/divider.png" width="440" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <p>
-<img src="https://img.shields.io/badge/TypeScript-5-C9A227?style=for-the-badge&logo=typescript&logoColor=C9A227&labelColor=0B0F0C" alt="TypeScript 5"><img src="https://img.shields.io/badge/Preact-10-C9A227?style=for-the-badge&logo=preact&logoColor=C9A227&labelColor=0B0F0C" alt="Preact 10"><img src="https://img.shields.io/badge/Sass-C9A227?style=for-the-badge&logo=sass&logoColor=C9A227&labelColor=0B0F0C" alt="Sass"><img src="https://img.shields.io/badge/Webpack-5-C9A227?style=for-the-badge&logo=webpack&logoColor=C9A227&labelColor=0B0F0C" alt="Webpack 5">
+<img src="https://img.shields.io/badge/TypeScript-5-201F1D?style=for-the-badge&logo=typescript&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript 5"><img src="https://img.shields.io/badge/Preact-10-201F1D?style=for-the-badge&logo=preact&logoColor=EDE9E2&labelColor=201F1D" alt="Preact 10"><img src="https://img.shields.io/badge/Sass-201F1D?style=for-the-badge&logo=sass&logoColor=EDE9E2&labelColor=201F1D" alt="Sass"><img src="https://img.shields.io/badge/Webpack-5-201F1D?style=for-the-badge&logo=webpack&logoColor=EDE9E2&labelColor=201F1D" alt="Webpack 5">
 </p>
 
 **[Live →](https://trippixn.com/verso)**
 
 </div>
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -31,7 +29,7 @@ put together — the source stays private.
 
 </div>
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -47,9 +45,9 @@ put together — the source stays private.
 
 </div>
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
-## <img src="assets/icon-bolt.png" width="22" align="top"> &nbsp;How it works
+## <img src="assets/icon-zap.png" width="22" align="top"> &nbsp;How it works
 
 ```
   instagram.com ─────────────────────────────────────────────────┐
@@ -86,9 +84,9 @@ merge or replace, so a list built on one machine survives to the next.
 fixture accounts, which is how every screenshot above was rendered and how the
 interface is worked on without touching a real account.
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
-## <img src="assets/icon-bars.png" width="22" align="top"> &nbsp;What it's made of
+## <img src="assets/icon-layers.png" width="22" align="top"> &nbsp;What it's made of
 
 | | |
 |:--|:--|
@@ -102,7 +100,7 @@ interface is worked on without touching a real account.
 > Instagram's terms do not allow. Its delays exist to stay under the rate
 > limits. Use at your own risk.
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -110,7 +108,7 @@ interface is worked on without touching a real account.
 
 Built by **[Trippixn](https://trippixn.com)** &nbsp;·&nbsp; [discord.gg/syria](https://discord.gg/syria)
 
-<img src="assets/divider.png" width="440" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <sub>Verso is a private project. This repository is a preview — the source is not published.</sub>
 
