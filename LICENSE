@@ -6,8 +6,11 @@ This repository is a PREVIEW. It exists to document the engineering and
 design of Verso, a private project. It is not an open-source project and
 no licence to use, copy, modify or distribute is granted.
 
-The screenshots and descriptions in this repository are published for
-reading — to show what was built and how. The source, its build, and its
-landing page are not published here.
+The code excerpts shown in this repository are published for reading —
+to explain how a problem was solved and why. They are not offered for
+reuse, and the app's full source, its build and its log service are not
+published here.
+
+The accounts shown in the demos are made up for the recording.
 
 If you want to talk about any of it: trippixn.com

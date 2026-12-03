@@ -1,16 +1,24 @@
-# This repository must never carry anything operational. The real source
-# lives elsewhere and privately; these patterns exist so a stray copy can't
-# be committed by accident.
+# This repository must never carry anything operational. The app's real
+# source lives elsewhere and privately; these patterns exist so a stray
+# copy can't be committed by accident.
 
+.build/
 .env
 .env.*
 *.log
 node_modules/
 dist/
+src/
+sidecar/
 *.js
+*.mjs
 *.ts
 *.tsx
 *.scss
+*.py
+*.webm
+*.mp4
 
 # macOS
 .DS_Store
+Icon?

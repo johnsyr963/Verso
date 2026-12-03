@@ -1,19 +1,21 @@
 <div align="center">
 
-<img src="assets/logo.png" width="112" alt="Verso">
+<img src="assets/logo.png" width="120" alt="Verso">
 
 # Verso
 
-**See who's on the other side.**
+**See who doesn't follow you back on Instagram, and unfollow only the ones you pick.**
 
-Scan the accounts you follow on Instagram, find the ones that do not follow
-you back, and unfollow only the ones you pick — from a single script that
-runs inside your own browser.
+<img src="assets/scan.gif" width="100%" alt="Verso opening on Instagram, scanning 412 following and 372 followers, and landing on the 47 accounts that don't follow back">
+
+One click inside Instagram reads who you follow and who follows you back,
+right in your own browser. No password, no app, no account to sign up for:
+just the list, sorted, with the people who left you since last time.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <p>
-<img src="https://img.shields.io/badge/TypeScript-5-201F1D?style=for-the-badge&logo=typescript&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript 5"><img src="https://img.shields.io/badge/Preact-10-201F1D?style=for-the-badge&logo=preact&logoColor=EDE9E2&labelColor=201F1D" alt="Preact 10"><img src="https://img.shields.io/badge/Sass-201F1D?style=for-the-badge&logo=sass&logoColor=EDE9E2&labelColor=201F1D" alt="Sass"><img src="https://img.shields.io/badge/Webpack-5-201F1D?style=for-the-badge&logo=webpack&logoColor=EDE9E2&labelColor=201F1D" alt="Webpack 5">
+<img src="https://img.shields.io/badge/TypeScript-5-201F1D?style=for-the-badge&logo=typescript&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript 5"><img src="https://img.shields.io/badge/Preact-10-201F1D?style=for-the-badge&logo=preact&logoColor=EDE9E2&labelColor=201F1D" alt="Preact 10"><img src="https://img.shields.io/badge/Sass-201F1D?style=for-the-badge&logo=sass&logoColor=EDE9E2&labelColor=201F1D" alt="Sass"><img src="https://img.shields.io/badge/Webpack-5-201F1D?style=for-the-badge&logo=webpack&logoColor=EDE9E2&labelColor=201F1D" alt="Webpack 5"><img src="https://img.shields.io/badge/Tampermonkey-userscript-201F1D?style=for-the-badge&logo=tampermonkey&logoColor=EDE9E2&labelColor=201F1D" alt="Tampermonkey userscript"><img src="https://img.shields.io/badge/FastAPI-201F1D?style=for-the-badge&logo=fastapi&logoColor=EDE9E2&labelColor=201F1D" alt="FastAPI">
 </p>
 
 **[Live →](https://trippixn.com/verso)**
@@ -22,77 +24,73 @@ runs inside your own browser.
 
 <div align="center">
 
-Verso is a private project. This is a preview of what it does and how it's
-put together — the source stays private.
+Verso is a private project by [Trippixn](https://trippixn.com). This is a
+preview of what it does and how it feels. The source stays private.
 
-**One pasted script** · zero installs · nothing leaves the browser
-
-</div>
-
-<div align="center">
-
-|  |  |
-|:-:|:-:|
-| <img src="assets/tile-launch.png" width="450"> | <img src="assets/tile-results.png" width="450"> |
-| **Launch** — one button, no account setup; the scan uses the session you are already logged into | **Results** — alphabetised, filterable by verified, private, and no-picture, with a running summary |
-
-|  |  |
-|:-:|:-:|
-| <img src="assets/tile-settings.png" width="450"> | <img src="assets/tile-landing.png" width="450"> |
-| **Settings** — the four delays that pace the scan and the unfollow queue, and whitelist import/export | **Landing** — copy the script or drag the bookmarklet, then run it on instagram.com |
+**~7,000 lines TypeScript** · **~1,400 lines Sass** · **170+ tests** · 36 custom 3D gold icons
 
 </div>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bolt-dark.png"><img src="assets/icon-bolt-light.png" width="22" align="top" alt=""></picture> &nbsp;How it works
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-play-dark.png"><img src="assets/icon-play-light.png" width="22" align="top" alt=""></picture> &nbsp;See it in action
 
+**Pick, keep, unfollow.** Tick the accounts you're done with, star the ones
+you want to keep no matter what, and start the run. Verso works through the
+list at a human pace, rests between batches, and shows every result live.
+Changed your mind? Re-follow is one click.
+
+<img src="assets/unfollow.gif" width="100%" alt="Ticking four accounts, keeping one with the star, then the unfollow run finishing with Re-follow on every row">
+
+**Who left, who's new.** Every scan is compared with the last one, so you see
+who unfollowed you, who followed you, and who you followed since. Mutuals,
+fans and everyone you follow are one tab away, with search that highlights as
+you type.
+
+<img src="assets/changes.gif" width="100%" alt="The Changes tab listing who unfollowed you and who is new, then Mutuals searched for 'lina'">
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-spark-dark.png"><img src="assets/icon-spark-light.png" width="22" align="top" alt=""></picture> &nbsp;Highlights
+
+- **Runs where you already are.** A small gold V sits on Instagram. One click
+  opens Verso over the page, using the session you're already logged in with.
+- **Your lists stay with you.** Follow lists are read and kept in your own
+  browser, and never sent anywhere.
+- **Safe by design.** Human pacing with rests, a daily limit, and an instant
+  stop if Instagram pushes back. A half-finished run can be picked up later.
+- **Kept list.** Star the accounts you never want to unfollow and they stay
+  out of every run.
+- **Fast to work with.** Filters (private, verified, no posts, no bio), sorts,
+  keyboard shortcuts, and export to CSV or JSON.
+- **Always current.** Installs once through Tampermonkey and updates itself.
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-code-dark.png"><img src="assets/icon-code-light.png" width="22" align="top" alt=""></picture> &nbsp;A peek at the code
+
+The whole interface is one small Preact app, styled from a single set of
+tokens:
+
+```scss
+.verso {
+  --v-ground:  #0d0e10;   /* the night behind it all */
+  --v-surface: #141518;   /* cards and bars          */
+  --v-ink:     #f2f3f5;   /* words                   */
+  --v-soft:    #a3a6ad;
+  --v-accent:  #d4af37;   /* the gold of the V       */
+}
 ```
-  instagram.com ─────────────────────────────────────────────────┐
-  (your logged-in session)                                       │
-                                                                 │
-     paste ▶  ┌───────────────────────────┐                      │
-              │           Verso           │                      │
-              │                           │   follow list, paged │
-              │  Scan loop ───────────────┼──► private GraphQL   │
-              │   jittered delays,        │◄──                   │
-              │   pause / resume          │                      │
-              │                           │                      │
-              │  Whitelist ── localStorage│                      │
-              │   click an avatar to keep │                      │
-              │                           │   one POST per user  │
-              │  Unfollow queue ──────────┼──► friendships API   │
-              │   paced, logged, filtered │                      │
-              └───────────────────────────┘                      │
-                                                                 │
-  nothing else. no server, no key, no account of ours ───────────┘
+
+"Who left you" is a comparison of two scans, kept small enough to store
+thousands of accounts in the browser:
+
+```ts
+const leftFollowers = missingFrom(previous.followers, nowFollowers);
+const leftFollowing = missingFrom(previous.following, nowFollowing)
+  .filter(p => !unfollowedByVerso.has(p.id));
+
+// Gone from both lists at once: the account was deactivated, not a goodbye.
+const deactivated = leftFollowers.filter(p => leftFollowingIds.has(p.id));
 ```
 
-The script mounts over the Instagram page and drives two loops. The **scan**
-pages through the follow list with jittered delays and a longer pause every
-six requests; it can be paused and resumed mid-run. The **unfollow queue**
-sends one request per selected account, waits between each, and rests for five
-minutes after every five. Both sets of delays are user-tunable and persisted.
-
-**Whitelist.** Click an avatar to keep that account out of every future
-selection. It lives in `localStorage`, exports to JSON, and imports back with
-merge or replace, so a list built on one machine survives to the next.
-
-**Preview mode.** On `localhost` the bundle swaps Instagram for a dozen
-fixture accounts, which is how every screenshot above was rendered and how the
-interface is worked on without touching a real account.
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bars-dark.png"><img src="assets/icon-bars-light.png" width="22" align="top" alt=""></picture> &nbsp;What it's made of
-
-| | |
-|:--|:--|
-| **UI** | Preact through the React compat alias, TypeScript, Sass |
-| **Build** | Webpack to one file; the masthead font and the mark ride inside it as data URIs |
-| **Delivery** | The built script is spliced into a landing page with a copy button and a bookmarklet |
-| **Type** | Judas Caps for display, the same face as the trippixn.com masthead |
-
-> [!WARNING]
-> Verso talks to Instagram's private endpoints and automates unfollowing, which
-> Instagram's terms do not allow. Its delays exist to stay under the rate
-> limits. Use at your own risk.
+**Built with:** TypeScript and Preact · Sass · Webpack, bundled into one
+Tampermonkey userscript · a small Python FastAPI service for usage and error
+logs · Node's test runner and pytest.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
@@ -102,6 +100,6 @@ interface is worked on without touching a real account.
 
 Built by **[Trippixn](https://trippixn.com)** &nbsp;·&nbsp; [discord.gg/syria](https://discord.gg/syria)
 
-<sub>Verso is a private project. This repository is a preview — the source is not published.</sub>
+<sub>Verso is a private project. This repository is a preview — the source, its build and its services are not published. The accounts in the demos are made up.</sub>
 
 </div>
