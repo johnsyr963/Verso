@@ -43,7 +43,7 @@ put together — the source stays private.
 
 </div>
 
-## How it works
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bolt-dark.png"><img src="assets/icon-bolt-light.png" width="22" align="top" alt=""></picture> &nbsp;How it works
 
 ```
   instagram.com ─────────────────────────────────────────────────┐
@@ -80,7 +80,7 @@ merge or replace, so a list built on one machine survives to the next.
 fixture accounts, which is how every screenshot above was rendered and how the
 interface is worked on without touching a real account.
 
-## What it's made of
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bars-dark.png"><img src="assets/icon-bars-light.png" width="22" align="top" alt=""></picture> &nbsp;What it's made of
 
 | | |
 |:--|:--|
